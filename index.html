@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suhita Srutee — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- ───────── NAV ───────── -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">Suhita Srutee</div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#home"      class="nav__link">Home</a></li>
+      <li><a href="#about"     class="nav__link">About</a></li>
+      <li><a href="#skills"    class="nav__link">Skills</a></li>
+      <li><a href="#projects"  class="nav__link">Projects</a></li>
+      <li><a href="#education" class="nav__link">Education</a></li>
+      <li><a href="#contact"   class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ───────── HOME ───────── -->
+  <section class="home" id="home">
+
+    <!-- LEFT: 3D scene + photo floating inside -->
+    <div class="home__3d" id="home3d">
+      <canvas id="threeCanvas"></canvas>
+
+      <!-- ★ Profile photo sits INSIDE the 3D panel -->
+      <div class="home__photo-container">
+        <div class="home__photo-ring-outer"></div>
+        <div class="home__photo-ring-inner"></div>
+        <div class="home__photo-circle" id="profileCircle">
+          <!--
+            ╔══════════════════════════════════════╗
+            ║  REPLACE THE IMG SRC WITH YOUR PHOTO ║
+            ║  e.g. src="photo.jpg"                ║
+            ╚══════════════════════════════════════╝
+          -->
+          <img
+            src="Profile pic.jpeg"
+            alt="Suhita Srutee"
+            id="profileImg"
+          />
+        </div>
+      </div>
+
+      <div class="home__3d-hint">✦ Drag to rotate</div>
+    </div>
+
+    <!-- RIGHT: Text intro -->
+    <div class="home__intro">
+      <span class="home__tag">Full-Stack Developer &amp; Interface Sculptor</span>
+      <h1 class="home__name">Suhita Srutee</em></h1>
+      <p class="home__sub">
+       Undergraduate at Jahangirnagar University — full stack developer turning complex backend architecture into beautiful, interactive digital experiences.
+      </p>
+      <div class="home__cta">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact"  class="btn btn--outline">Contact Me</a>
+      </div>
+      <div class="home__socials">
+        <a href="https://github.com/suhita-04"           target="_blank" class="social-pill">GitHub</a>
+        <a href="https://linkedin.com/in/suhita-srutee"  target="_blank" class="social-pill">LinkedIn</a>
+        <a href="mailto:suhitasrutee91@gmail.com"                        class="social-pill">Email</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ───────── ABOUT ───────── -->
+  <section class="section about" id="about">
+    <div class="section__header">
+      <span class="section__num">01</span>
+      <h2 class="section__title">About Me</h2>
+    </div>
+
+    <div class="about__grid">
+
+      <div class="about__card about__card--highlight reveal">
+        <div class="about__card-icon">✦</div>
+        <h3>Who I Am</h3>
+        <p>I am an Information Technology undergraduate at Jahangirnagar University, dedicated to bridging academic excellence with hands-on technical execution. As a full-stack developer with an interest in machine learning, I specialize in building complete digital ecosystems—from robust backend architecture and intelligent, data-driven algorithms to responsive, user-centric frontends. I thrive at the intersection of logic and creativity, constantly seeking to transform complex real-world problems into scalable, elegant software solutions that deliver genuine impact.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">⌨</div>
+        <h3>Backend Focus</h3>
+        <p>Architecting robust server-side systems with RESTful APIs in Node.js &amp; Django, coupled with disciplined PostgreSQL and MySQL database design.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">🤖</div>
+        <h3>Machine Learning</h3>
+        <p>Exploring AI — from supervised learning to neural networks — using Python, scikit-learn, NumPy and Pandas to turn raw data into real-world predictions.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">🌐</div>
+        <h3>Full-Stack Reach</h3>
+        <p>React on the front, Node/Django on the back, SQL underneath — I strive for seamless, performant end-to-end user experiences.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">🏆</div>
+        <h3>CGPA 3.67</h3>
+        <p>Maintaining a strong academic record while simultaneously shipping real projects and contributing to IEEE WIE events at Jahangirnagar University.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">📡</div>
+        <h3>IEEE WIE Leader</h3>
+        <p>Assistant Secretary of the Women in Engineering affinity group — organising technical workshops, anchoring events, and mentoring fellow students.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">🎤</div>
+        <h3>Communicator</h3>
+        <p>Fluent in English with strong anchoring and public-speaking experience, translating complex tech into compelling narratives for diverse audiences.</p>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="about__card-icon">🤝</div>
+        <h3>Team Player</h3>
+        <p>Experienced in project and team management — coordinating multi-disciplinary groups to deliver high-quality results on time, every time.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── SKILLS ───────── -->
+  <section class="section skills" id="skills">
+    <div class="section__header">
+      <span class="section__num">02</span>
+      <h2 class="section__title">Skills</h2>
+    </div>
+
+    <div class="skills__categories">
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Languages</h3>
+        <div class="skills__tags">
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+        </div>
+      </div>
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Frameworks &amp; Libraries</h3>
+        <div class="skills__tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Django</span>
+          <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">Express.js</span>
+         
+         
+        </div>
+      </div>
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Databases</h3>
+        <div class="skills__tags">
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">PostgreSQL</span>
+         
+        </div>
+      </div>
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">AI / Data Science</h3>
+        <div class="skills__tags">
+          <span class="skill-tag">Machine Learning</span>
+    
+          <span class="skill-tag">NumPy</span>
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">Data Analysis</span>
+        </div>
+      </div>
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Tools &amp; Platforms</h3>
+        <div class="skills__tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Professional</h3>
+        <div class="skills__tags">
+          <span class="skill-tag">Project Management</span>
+          <span class="skill-tag">Team Leadership</span>
+          <span class="skill-tag">Research Skills</span>
+          <span class="skill-tag">Event Management</span>
+          <span class="skill-tag">Anchoring</span>
+          <span class="skill-tag">Academic Presentation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills__bars reveal">
+      <h3 class="skills__group-title" style="margin-bottom:1.8rem;">Core Proficiencies</h3>
+      <div class="bar-row"><span class="bar-label">Python</span><div class="bar"><div class="bar__fill" data-w="88"></div></div><span class="bar-pct">88%</span></div>
+      <div class="bar-row"><span class="bar-label">JavaScript / Node.js</span><div class="bar"><div class="bar__fill" data-w="82"></div></div><span class="bar-pct">82%</span></div>
+      <div class="bar-row"><span class="bar-label">React</span><div class="bar"><div class="bar__fill" data-w="75"></div></div><span class="bar-pct">75%</span></div>
+      <div class="bar-row"><span class="bar-label">Django</span><div class="bar"><div class="bar__fill" data-w="78"></div></div><span class="bar-pct">78%</span></div>
+      <div class="bar-row"><span class="bar-label">SQL / Databases</span><div class="bar"><div class="bar__fill" data-w="80"></div></div><span class="bar-pct">80%</span></div>
+      <div class="bar-row"><span class="bar-label">Machine Learning</span><div class="bar"><div class="bar__fill" data-w="70"></div></div><span class="bar-pct">70%</span></div>
+    </div>
+  </section>
+
+  <!-- ───────── PROJECTS ───────── -->
+  <section class="section projects" id="projects">
+    <div class="section__header">
+      <span class="section__num">03</span>
+      <h2 class="section__title">Projects</h2>
+    </div>
+    <div class="projects__grid">
+
+      <div class="project-card reveal">
+        <div class="project-card__top">
+          <span class="project-card__number">01</span>
+          <a href="https://github.com/NasorHidar/SkillCurrency.git" target="_blank" class="project-card__gh" title="View on GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="project-card__title">Skill Currency</h3>
+        <p class="project-card__tagline">Trade Skills · Build Future</p>
+        <p class="project-card__desc">An ongoing platform facilitating skill exchange and professional growth within technical communities — a marketplace where users can monetise and trade their digital skill sets.</p>
+        <div class="project-card__tech">
+          <span>Node.js</span><span>React</span><span>PostgreSQL</span>
+        </div>
+        <a href="https://github.com/NasorHidar/SkillCurrency" target="_blank" class="project-card__btn">
+          View on GitHub →
+        </a>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-card__top">
+          <span class="project-card__number">02</span>
+          <a href="https://github.com/NasorHidar/SkillCurrency" target="_blank" class="project-card__gh" title="View on GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="project-card__title">MarkNest</h3>
+        <p class="project-card__tagline">Software Project Development</p>
+        <p class="project-card__desc">A full-stack web application designed to streamline organisational tasks and data management, featuring intuitive dashboards, role-based access, and real-time updates.</p>
+        <div class="project-card__tech">
+          <span>Django</span><span>Python</span><span>MySQL</span><span>HTML/CSS</span>
+        </div>
+        <a href="https://github.com/Shahsamsu1668/MarkNest" target="_blank" class="project-card__btn">
+          View on GitHub →
+        </a>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-card__top">
+          <span class="project-card__number">03</span>
+          <a href="https://github.com/Shahsamsu1668/Chat-Box-Project" target="_blank" class="project-card__gh" title="View on GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="project-card__title">Chat Box</h3>
+        <p class="project-card__tagline">Real-time Communication App</p>
+        <p class="project-card__desc">A functional real-time chat application using WebSocket / Socket.io — supporting multiple rooms, instant messaging, and seamless low-latency user interaction.</p>
+        <div class="project-card__tech">
+          <span>Node.js</span><span>Socket.io</span><span>JavaScript</span>
+        </div>
+        <a href="https://github.com/suhita-04/Chat-Box-Project" target="_blank" class="project-card__btn">
+          View on GitHub →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── EDUCATION ───────── -->
+  <section class="section education" id="education">
+    <div class="section__header">
+      <span class="section__num">04</span>
+      <h2 class="section__title">Education &amp; Experience</h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <span class="timeline__date">Feb 2023 – May 2027</span>
+          <h3>B.Sc. in Information Technology</h3>
+          <p class="timeline__org">Jahangirnagar University</p>
+          <p>CGPA: <strong>3.67</strong> — Rigorous IIT programme with focus on software engineering, databases, AI/ML, and full-stack development.</p>
+        </div>
+      </div>
+
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <span class="timeline__date">2019 – 2021</span>
+          <h3>Higher Secondary Certificate (Science)</h3>
+          <p class="timeline__org">Viqarunnisa Noon School and College</p>
+          <p>GPA: <strong>5.00</strong> — Perfect score in the Science stream, building a strong foundation in mathematics and analytical thinking.</p>
+        </div>
+      </div>
+
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <span class="timeline__date">Jan 2024 – Present</span>
+          <h3>Assistant Secretary — IEEE WIE</h3>
+          <p class="timeline__org">IEEE Student Branch, Jahangirnagar University</p>
+          <p>Coordinating technical events and team communication for the Women in Engineering affinity group. Anchoring events, volunteering in community initiatives, and mentoring fellow students in tech.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── CONTACT ───────── -->
+  <section class="section contact" id="contact">
+    <div class="section__header">
+      <span class="section__num">05</span>
+      <h2 class="section__title">Get In Touch</h2>
+    </div>
+    <p class="contact__intro">I'm always open to new opportunities, collaborations, and conversations. Feel free to reach out!</p>
+
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <div class="contact__item">
+          <span class="contact__icon">✉</span>
+          <div>
+            <p class="contact__label">Email</p>
+            <a href="mailto:suhitasrutee91@gmail.com">suhitasrutee91@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact__item">
+          <span class="contact__icon">☎</span>
+          <div>
+            <p class="contact__label">Phone</p>
+            <a href="tel:+8801959139792">+880 1959139792</a>
+          </div>
+        </div>
+        <div class="contact__item">
+          <span class="contact__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </span>
+          <div>
+            <p class="contact__label">GitHub</p>
+            <a href="https://github.com/suhita-04" target="_blank">github.com/suhita-04</a>
+          </div>
+        </div>
+        <div class="contact__item">
+          <span class="contact__icon" style="font-size:.75rem;font-weight:700;">in</span>
+          <div>
+            <p class="contact__label">LinkedIn</p>
+            <a href="https://linkedin.com/in/suhita-srutee" target="_blank">Suhita Srutee</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact__form reveal" id="contactForm">
+        <div class="form-group">
+          <label for="cname">Name</label>
+          <input type="text" id="cname" placeholder="Your name" required/>
+        </div>
+        <div class="form-group">
+          <label for="cemail">Email</label>
+          <input type="email" id="cemail" placeholder="your@email.com" required/>
+        </div>
+        <div class="form-group">
+          <label for="cmessage">Message</label>
+          <textarea id="cmessage" rows="5" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message ✦</button>
+        <p class="form__success" id="formSuccess">Message sent! I'll get back to you soon 🌸</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <p>Crafted with 🌸 by <strong>Suhita Srutee</strong> &copy; 2026</p>
+    
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
